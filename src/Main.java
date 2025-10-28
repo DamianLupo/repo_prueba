@@ -3,6 +3,6 @@
 public class Main {
     public static void main(String[] args) {
 
-        System.out.println("Probando github para java clase del viernes");
+        System.out.println("Ahora esto lo subimos desde gitbash para que tambien vean como es eso");
     }
 }
