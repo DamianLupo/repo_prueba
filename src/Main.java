@@ -3,6 +3,6 @@
 public class Main {
     public static void main(String[] args) {
 
-        System.out.println("Ahora cambio esto, lo subo en una rama y lo mergeo");
+        System.out.println("Ahora subo la rama desde gitbash y la mergeo");
     }
 }
